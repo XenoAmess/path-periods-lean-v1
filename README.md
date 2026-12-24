@@ -88,3 +88,9 @@ Both arm lengths may be zero. The product is checked against the label counts. S
 For all lengths of the two arms, integer bisection and the maximal exact power yield the period ratio using at most two primality queries. The supporting statements bound the bases, exponents and powers compared in each bisection.
 
 This proof was added after the preprint release. It treats the exceptional branch. It does not establish the complete bit complexity of the general algorithm. See `comparator-L.json`, `ChallengeL.lean` and `SolutionL.lean`. Use `lake build ChallengeL SolutionL` to check these modules.
+
+## Long-prefix witnesses
+
+If every specified prime power has a certified pole at the indicated order, the least period equals the vertex denominator. The certificate may use a different field at each order.
+
+This post-release proof gives a sufficient criterion and explains the transfer from a primitive root in a field to the complex pole test. It does not include an exhaustive replay of the long-prefix scan. See `comparator-M.json`, `ChallengeM.lean` and `SolutionM.lean`. Use `lake build ChallengeM SolutionM` to check these modules.

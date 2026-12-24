@@ -1,0 +1,19 @@
+{
+  "challenge_module": "ChallengeM",
+  "solution_module": "SolutionM",
+  "theorem_names": [
+    "PathPeriods.ScanProof.prefix_size",
+    "PathPeriods.ScanProof.long_size",
+    "PathPeriods.ScanProof.large_power",
+    "PathPeriods.ScanProof.transfer",
+    "PathPeriods.ScanProof.certify",
+    "PathPeriods.ScanProof.small_order",
+    "PathPeriods.ScanProof.cut_order",
+    "PathPeriods.ScanProof.screen"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
