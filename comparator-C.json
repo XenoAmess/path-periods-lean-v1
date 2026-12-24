@@ -1,0 +1,36 @@
+{
+  "challenge_module": "ChallengeC",
+  "solution_module": "SolutionC",
+  "theorem_names": [
+    "PathPeriods.Reverse.verifyC_flip_involutive",
+    "PathPeriods.Reverse.verifyC_flip_prepend",
+    "PathPeriods.Reverse.verifyC_counts_eq",
+    "PathPeriods.Reverse.verifyC_period_iff",
+    "PathPeriods.Reverse.verifyC_clears_iff",
+    "PathPeriods.WordExpansion.verifyC_expand",
+    "PathPeriods.WordExpansion.verifyC_entry_eq",
+    "PathPeriods.WordExpansion.verifyC_entry_shift",
+    "PathPeriods.WordExpansion.verifyC_entry_constant",
+    "PathPeriods.WordAtOne.verifyC_eval",
+    "PathPeriods.WordTorsion.verifyC_nonvertical",
+    "PathPeriods.WordTorsion.verifyC_vertical_formula",
+    "PathPeriods.WordTorsion.verifyC_vertical",
+    "PathPeriods.WordTorsion.verifyC_finite",
+    "PathPeriods.WordAtoms.verifyC_bounds",
+    "PathPeriods.WordAtoms.verifyC_mono",
+    "PathPeriods.WordAtoms.verifyC_pos",
+    "PathPeriods.WordAtoms.verifyC_expansion",
+    "PathPeriods.WordMass.verifyC_grow_le",
+    "PathPeriods.WordSpan.verifyC_coeff_bound",
+    "PathPeriods.WordSpan.verifyC_bound",
+    "PathPeriods.WordInitial.verifyC_number",
+    "PathPeriods.WordInitial.verifyC_initial",
+    "PathPeriods.WordInitial.verifyC_other",
+    "PathPeriods.WordInitial.verifyC_specialize"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

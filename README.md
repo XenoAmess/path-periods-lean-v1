@@ -28,3 +28,9 @@ Use Lean 4.37.1 and the committed manifest. Run `lake exe cache get`, then `lake
 The integer moment test recovers pole orders, and the corresponding divisibility condition detects period collapse. This group also treats strict edges, monomial substitutions and the analytic estimates at primitive roots.
 
 The numbered results include the short and large residue lemmas. The 54 targets are distinct from the proof entry points in the first comparison. Their implementation uses modules from the same archive. See `comparator-B.json`, `ChallengeB.lean` and `SolutionB.lean`. Use `lake build ChallengeB SolutionB` to check these modules.
+
+## Reversal, suffix expansion and torsion points
+
+Reversing the path and switching signs preserves the counts and denominator. The positive Gaussian expansion controls the path numerator. The bivariate suffix polynomial has only finitely many torsion zeros outside its vertical components and integral monomial graphs.
+
+The 25 targets include a direct proof for the path polynomial in the qualitative discussion of cyclotomic points. The six modules with Torsion in their names extend the preprint archive. They prove this special case after publication using averages of roots of unity and restrictions to one-parameter curves. No general bound for arbitrary curves is claimed. These extra modules keep the toolchain and libraries of version 1.0. See `comparator-C.json`, `ChallengeC.lean` and `SolutionC.lean`. Use `lake build ChallengeC SolutionC` to check these modules.
