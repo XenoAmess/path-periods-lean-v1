@@ -24,7 +24,8 @@
     "PathPeriods.SingleProfile.verifyD_poles",
     "PathPeriods.SingleProfile.verifyD_series_poles",
     "PathPeriods.Count.mem_box",
-    "PathPeriods.Count.mem_rows"
+    "PathPeriods.Count.mem_rows",
+    "PathPeriods.ExceptionalCount.Family.prod._proof_4"
   ],
   "permitted_axioms": [
     "propext",
