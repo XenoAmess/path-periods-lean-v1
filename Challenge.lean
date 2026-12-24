@@ -73,6 +73,8 @@ end PathPeriods.Geometry
 
 namespace PathPeriods.One
 
+-- Keep the separate matcher name used by this definition in its own module.
+set_option bootstrap.genMatcherCode false in
 /-- Lcm of the selected positive orders up to the inclusive bound. -/
 def foldLcm (f : Nat → Bool) : Nat → Nat
   | 0 => 1
@@ -83,6 +85,7 @@ end PathPeriods.One
 namespace PathPeriods.Poles
 
 open Polynomial
+variable {K : Type*} [Field K] {d : ℕ} {ζ : K}
 
 /-- One factor of the product Q. -/
 def factor (K : Type*) [Field K] (j : ℕ) : K[X] := 1 - X ^ j
@@ -172,6 +175,8 @@ namespace PathPeriods.ThreeNumerator
 open Polynomial hiding factor
 open Poles SingleGaussian
 
+-- Keep the separate matcher name used by this definition in its own module.
+set_option bootstrap.genMatcherCode false in
 /-- Use the same Pascal recursion over the integers. -/
 def GZ : ℕ → ℕ → ℤ[X]
   | 0, _ => 1
@@ -238,6 +243,8 @@ namespace PathPeriods.WordPoly
 
 open Polynomial Word Poles SingleGaussian
 
+-- Keep the separate matcher name used by this definition in its own module.
+set_option bootstrap.genMatcherCode false in
 /-- The complementary-edge recursion over the integers. -/
 def PZ : ℕ → W → ℤ[X]
   | _, [] => 1
