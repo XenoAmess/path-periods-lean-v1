@@ -1,0 +1,20 @@
+{
+  "challenge_module": "ChallengeK",
+  "solution_module": "SolutionK",
+  "theorem_names": [
+    "PathPeriods.WordDescentPoly.verifyK_eval_prefix",
+    "PathPeriods.WordDescentPoly.verifyK_at_size",
+    "PathPeriods.WordDescentPoly.verifyK_large",
+    "PathPeriods.WordDescentPoly.verifyK_counts",
+    "PathPeriods.WordDescentPoly.verifyK_unique",
+    "PathPeriods.WordDescentPoly.verifyK_depends",
+    "PathPeriods.WordDescentPoly.verifyK_recurrence",
+    "PathPeriods.WordDescentPoly.verifyK_pascal",
+    "PathPeriods.WordDescentPoly.verifyK_negative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

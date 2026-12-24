@@ -70,3 +70,9 @@ The statements distinguish the strict conditions on the labels from the closed s
 We verify conditional weights, marked transfers, the Gaussian factors and coefficient support, and the interpretation of evaluation at one by linear extensions.
 
 Additional targets compare orders before and after a strict prefix and relate the expansion to the descent polynomial. See `comparator-G.json`, `ChallengeG.lean` and `SolutionG.lean`. Use `lake build ChallengeG SolutionG` to check these modules.
+
+## Descent polynomials
+
+The polynomial for the prescribed descent set satisfies a recurrence and gives identities at negative integral arguments.
+
+The comparison with the specialized cut expansion is in ChallengeG. See `comparator-K.json`, `ChallengeK.lean` and `SolutionK.lean`. Use `lake build ChallengeK SolutionK` to check these modules.
