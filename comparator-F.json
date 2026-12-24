@@ -35,7 +35,14 @@
     "PathPeriods.Full.verifyF_period_iff",
     "PathPeriods.Full.verifyF_least_period",
     "PathPeriods.Full.verifyF_clears",
-    "PathPeriods.Full.verifyF_exact_ratio"
+    "PathPeriods.Full.verifyF_exact_ratio",
+    "PathPeriods.Count.mem_box",
+    "PathPeriods.Count.mem_rows",
+    "PathPeriods.ExceptionalCount.grid_mem",
+    "PathPeriods.ExceptionalCount.grid._proof_2",
+    "PathPeriods.ExceptionalCount.Family.prod._proof_4",
+    "PathPeriods.ExceptionalCount.axes._proof_3",
+    "PathPeriods.ExceptionalCount.params._proof_2"
   ],
   "permitted_axioms": [
     "propext",

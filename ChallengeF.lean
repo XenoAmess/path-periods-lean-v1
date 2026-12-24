@@ -51,27 +51,10 @@ def rows (k N : ℕ) : Finset (List ℕ) :=
   (box N k).filter (fun l => l.sum = N ∧ l.Pairwise (· ≤ ·))
 
 theorem mem_box {B k : ℕ} {l : List ℕ} :
-    l ∈ box B k ↔ l.length = k ∧ ∀ x ∈ l, x ≤ B := by
-  induction k generalizing l with
-  | zero => cases l <;> simp [box]
-  | succ k ih =>
-    cases l with
-    | nil => simp [box]
-    | cons a l =>
-      simp only [box, Finset.mem_biUnion, Finset.mem_range, Finset.mem_image, ih,
-        List.cons.injEq, List.length_cons, Nat.succ.injEq, List.forall_mem_cons]
-      constructor
-      · rintro ⟨x,hx,t,⟨hl,ht⟩,rfl,rfl⟩
-        exact ⟨hl, Nat.lt_succ_iff.mp hx, ht⟩
-      · rintro ⟨hl,hx,ht⟩
-        exact ⟨a,Nat.lt_succ_iff.mpr hx,l,⟨hl,ht⟩,rfl,rfl⟩
+    l ∈ box B k ↔ l.length = k ∧ ∀ x ∈ l, x ≤ B := by sorry
 
 theorem mem_rows {k N : ℕ} {l : List ℕ} :
-    l ∈ rows k N ↔ l.length = k ∧ l.sum = N ∧ l.Pairwise (· ≤ ·) := by
-  rw [rows, Finset.mem_filter, mem_box]
-  refine ⟨fun h => ⟨h.1.1, h.2⟩, ?_⟩
-  rintro ⟨hl,rfl,hp⟩
-  exact ⟨⟨hl,fun _ h => List.le_sum_of_mem h⟩, rfl,hp⟩
+    l ∈ rows k N ↔ l.length = k ∧ l.sum = N ∧ l.Pairwise (· ≤ ·) := by sorry
 
 /-- A pair of lists, one for each arm. -/
 abbrev Blocks := List ℕ × List ℕ
@@ -418,9 +401,7 @@ def ray (d : ℕ) (hd : 0 < d) : Family ℕ where
 def grid (a k : ℕ) := (ray (a+2) (by omega)).prod (ray (k+2) (by omega))
 
 theorem grid_mem {a k N : ℕ} {x : ℕ × ℕ} :
-    x ∈ (grid a k).fibre N ↔ (a+2)*x.1 + (k+2)*x.2 = N := by
-  rw [Family.mem]
-  exact ⟨fun h => h.2,fun h => ⟨⟨trivial,trivial⟩,h⟩⟩
+    x ∈ (grid a k).fibre N ↔ (a+2)*x.1 + (k+2)*x.2 = N := by sorry
 
 /-- Both coordinates are positive. -/
 def both (p : ℕ × ℕ) : Prop := 0 < p.1 ∧ 0 < p.2
