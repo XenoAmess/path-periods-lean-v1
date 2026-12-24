@@ -56,7 +56,8 @@
     "PathPeriods.WordObstruction.verifyE_quadratic",
     "PathPeriods.WordObstruction.verifyE_no_subquadratic",
     "PathPeriods.Count.mem_box",
-    "PathPeriods.MarkedCount.chain_length"
+    "PathPeriods.MarkedCount.chain_length",
+    "PathPeriods.ExceptionalCount.Family.prod._proof_4"
   ],
   "permitted_axioms": [
     "propext",
