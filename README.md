@@ -52,3 +52,9 @@ The targets include both central examples and the obstruction to a uniform subqu
 A Gaussian binomial minus a monomial has root multiplicity at most two at roots of unity. The targets include the cyclotomic division criterion and the two finite counts for marked suffixes and Gaussian multiplicities.
 
 These are statements about the mathematical counts in the preprint. They do not certify any particular Python implementation. See `comparator-I.json`, `ChallengeI.lean` and `SolutionI.lean`. Use `lake build ChallengeI SolutionI` to check these modules.
+
+## Exceptional paths of every length
+
+The product and the arithmetic cancellation criterion yield the exact period ratio at every pair of arm lengths, its sharp threshold, the prime family and the introductory examples.
+
+The last group of proofs in the umbrella module PathPeriods.lean is reproduced in the solution from the line opening Count, Poles and Quasi. This avoids importing unrelated modules. See `comparator-F.json`, `ChallengeF.lean` and `SolutionF.lean`. Use `lake build ChallengeF SolutionF` to check these modules.

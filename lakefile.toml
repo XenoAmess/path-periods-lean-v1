@@ -45,3 +45,9 @@ name = "ChallengeI"
 
 [[lean_lib]]
 name = "SolutionI"
+
+[[lean_lib]]
+name = "ChallengeF"
+
+[[lean_lib]]
+name = "SolutionF"
