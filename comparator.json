@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PathPeriods.WordGeometry.verify_size_iff_vertex",
+    "PathPeriods.WordGeometry.verify_clears",
+    "PathPeriods.WordFull.verify_pole_iff",
+    "PathPeriods.WordFull.verify_period_iff",
+    "PathPeriods.WordFull.verify_supported",
+    "PathPeriods.WordFull.verify_T_dvd_D",
+    "PathPeriods.WordFull.verify_collapse_iff",
+    "PathPeriods.WordValuation.verify_valuation",
+    "PathPeriods.WordValuation.verify_collapse_iff_zero",
+    "PathPeriods.Inversions.verify_I_one_iff",
+    "PathPeriods.WordFar.verify_stable",
+    "PathPeriods.WordFar.verify_marked",
+    "PathPeriods.WordFar.verify_weak_case",
+    "PathPeriods.WordFar.verify_retain",
+    "PathPeriods.WordClassification.verify_shape",
+    "PathPeriods.WordClassification.verify_marked",
+    "PathPeriods.WordClassification.verify_weak_case",
+    "PathPeriods.WordDimension.verify_dimension",
+    "PathPeriods.WordVertices.verify_count",
+    "PathPeriods.WordSlice.verify_extra_iff",
+    "PathPeriods.WordSlice.verify_shape",
+    "PathPeriods.WordSlice.verify_geometric",
+    "PathPeriods.WordSlice.verify_ratios",
+    "PathPeriods.WordLattice.verify_poly_eq",
+    "PathPeriods.WordLattice.verify_mem_dilate",
+    "PathPeriods.WordLattice.verify_counts",
+    "PathPeriods.WordLattice.verify_period",
+    "PathPeriods.WordLattice.verify_weak_count",
+    "PathPeriods.WordLattice.verify_ehrhart_period"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
