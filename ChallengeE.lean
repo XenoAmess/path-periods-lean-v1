@@ -42,20 +42,7 @@ def box (B : ℕ) : ℕ → Finset (List ℕ)
   | k+1 => (Finset.range (B+1)).biUnion (fun x => (box B k).image (List.cons x))
 
 theorem mem_box {B k : ℕ} {l : List ℕ} :
-    l ∈ box B k ↔ l.length = k ∧ ∀ x ∈ l, x ≤ B := by
-  induction k generalizing l with
-  | zero => cases l <;> simp [box]
-  | succ k ih =>
-    cases l with
-    | nil => simp [box]
-    | cons a l =>
-      simp only [box, Finset.mem_biUnion, Finset.mem_range, Finset.mem_image, ih,
-        List.cons.injEq, List.length_cons, Nat.succ.injEq, List.forall_mem_cons]
-      constructor
-      · rintro ⟨x,hx,t,⟨hl,ht⟩,rfl,rfl⟩
-        exact ⟨hl, Nat.lt_succ_iff.mp hx, ht⟩
-      · rintro ⟨hl,hx,ht⟩
-        exact ⟨a,Nat.lt_succ_iff.mpr hx,l,⟨hl,ht⟩,rfl,rfl⟩
+    l ∈ box B k ↔ l.length = k ∧ ∀ x ∈ l, x ≤ B := by sorry
 
 end PathPeriods.Count
 
@@ -252,20 +239,7 @@ def Chain : List Bool → List ℕ → Prop
   | _, _ => False
 
 theorem chain_length {u : List Bool} {l : List ℕ} (hc : Chain u l) :
-    l.length = u.length+1 := by
-  induction u generalizing l with
-  | nil =>
-    match l with
-    | [] => contradiction
-    | [_] => rfl
-    | _ :: _ :: _ => contradiction
-  | cons b u ih =>
-    match l with
-    | [] => contradiction
-    | [_] => contradiction
-    | x :: y :: t =>
-      rw [Chain] at hc
-      exact congrArg Nat.succ (ih hc.2)
+    l.length = u.length+1 := by sorry
 
 /-- Give each mark in the list the same underlying sign. -/
 def block (u : List Bool) : Family (List ℕ) where

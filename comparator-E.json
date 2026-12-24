@@ -54,7 +54,9 @@
     "PathPeriods.CentreFull.verifyE_unbounded",
     "PathPeriods.CentreFull.verifyE_examples",
     "PathPeriods.WordObstruction.verifyE_quadratic",
-    "PathPeriods.WordObstruction.verifyE_no_subquadratic"
+    "PathPeriods.WordObstruction.verifyE_no_subquadratic",
+    "PathPeriods.Count.mem_box",
+    "PathPeriods.MarkedCount.chain_length"
   ],
   "permitted_axioms": [
     "propext",
