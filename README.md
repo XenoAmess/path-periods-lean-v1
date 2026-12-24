@@ -106,3 +106,9 @@ These post-release results do not certify the Python implementation, the total o
 For any marked path and each positive order, repeated cyclotomic division of the signed cut numerator has a unique stopping point. The resulting pole multiplicity agrees with the first surviving integer moment.
 
 The argument includes singleton paths and applies to every orientation counted in Section 8. The solution is the unmodified PathDivision module. Theorems quantify over the mathematical procedures and make no assertion about the implementation of a Python interpreter. See `comparator-O.json`, `ChallengeO.lean` and `SolutionO.lean`. Use `lake build ChallengeO SolutionO` to check these modules.
+
+## Exactly 35 collapses among 1,330 positive triples
+
+For all three-run paths with positive run lengths and at most 22 vertices, exactly 35 have least quasiperiod smaller than the vertex denominator. The Lean kernel checks each case by integer nondivisibility or an explicit polynomial quotient.
+
+The five proof modules are concatenated in dependency order. Each quotient is checked using the factorial coefficient bound on the marked path numerator. The counted value is a sum of indicators of actual period loss. No external table is accepted as a premise. See `comparator-P.json`, `ChallengeP.lean` and `SolutionP.lean`. Use `lake build ChallengeP SolutionP` to check these modules.
