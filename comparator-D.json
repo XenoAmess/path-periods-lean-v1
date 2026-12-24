@@ -22,7 +22,9 @@
     "PathPeriods.SingleProfile.verifyD_root_iff",
     "PathPeriods.SingleProfile.verifyD_at_order_one",
     "PathPeriods.SingleProfile.verifyD_poles",
-    "PathPeriods.SingleProfile.verifyD_series_poles"
+    "PathPeriods.SingleProfile.verifyD_series_poles",
+    "PathPeriods.Count.mem_box",
+    "PathPeriods.Count.mem_rows"
   ],
   "permitted_axioms": [
     "propext",
