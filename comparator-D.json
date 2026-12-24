@@ -1,0 +1,32 @@
+{
+  "challenge_module": "ChallengeD",
+  "solution_module": "SolutionD",
+  "theorem_names": [
+    "PathPeriods.Single.verifyD_candidate_large",
+    "PathPeriods.Single.verifyD_sharp_iff",
+    "PathPeriods.Single.verifyD_odd_family",
+    "PathPeriods.Single.verifyD_odd_family_not_power",
+    "PathPeriods.Single.verifyD_prime_ratio",
+    "PathPeriods.Single.verifyD_linear_lcm",
+    "PathPeriods.Single.verifyD_sharp_lcm",
+    "PathPeriods.Single.verifyD_odd_lcm",
+    "PathPeriods.Single.verifyD_quadratic",
+    "PathPeriods.SingleCount.verifyD_formula",
+    "PathPeriods.SingleCount.verifyD_mem_labels",
+    "PathPeriods.SingleFull.verifyD_large",
+    "PathPeriods.SingleFull.verifyD_series",
+    "PathPeriods.SingleFull.verifyD_period_iff",
+    "PathPeriods.SingleFull.verifyD_least_period",
+    "PathPeriods.SingleFull.verifyD_clears",
+    "PathPeriods.SingleFull.verifyD_missing_iff",
+    "PathPeriods.SingleProfile.verifyD_root_iff",
+    "PathPeriods.SingleProfile.verifyD_at_order_one",
+    "PathPeriods.SingleProfile.verifyD_poles",
+    "PathPeriods.SingleProfile.verifyD_series_poles"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

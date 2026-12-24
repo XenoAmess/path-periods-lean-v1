@@ -34,3 +34,9 @@ The numbered results include the short and large residue lemmas. The 54 targets 
 Reversing the path and switching signs preserves the counts and denominator. The positive Gaussian expansion controls the path numerator. The bivariate suffix polynomial has only finitely many torsion zeros outside its vertical components and integral monomial graphs.
 
 The 25 targets include a direct proof for the path polynomial in the qualitative discussion of cyclotomic points. The six modules with Torsion in their names extend the preprint archive. They prove this special case after publication using averages of roots of unity and restrictions to one-parameter curves. No general bound for arbitrary curves is claimed. These extra modules keep the toolchain and libraries of version 1.0. See `comparator-C.json`, `ChallengeC.lean` and `SolutionC.lean`. Use `lake build ChallengeC SolutionC` to check these modules.
+
+## Weak paths with one reversed edge
+
+For weak edges and one reversed edge we compute the multiplicity at each order, the least period and the missing orders, and prove sharp bounds for the two thresholds.
+
+The residue formula uses the size of the left chain. The period and threshold results require at least three vertices in the right chain. See `comparator-D.json`, `ChallengeD.lean` and `SolutionD.lean`. Use `lake build ChallengeD SolutionD` to check these modules.
