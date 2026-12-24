@@ -58,3 +58,9 @@ These are statements about the mathematical counts in the preprint. They do not 
 The product and the arithmetic cancellation criterion yield the exact period ratio at every pair of arm lengths, its sharp threshold, the prime family and the introductory examples.
 
 The last group of proofs in the umbrella module PathPeriods.lean is reproduced in the solution from the line opening Count, Poles and Quasi. This avoids importing unrelated modules. See `comparator-F.json`, `ChallengeF.lean` and `SolutionF.lean`. Use `lake build ChallengeF SolutionF` to check these modules.
+
+## Linear extensions and strict marks
+
+The major index enumerates the marked labels. Inclusion and exclusion at tied edges and a shuffle with fixed final entry give further descriptions of the series.
+
+The statements distinguish the strict conditions on the labels from the closed slice used for denominators. See `comparator-H.json`, `ChallengeH.lean` and `SolutionH.lean`. Use `lake build ChallengeH SolutionH` to check these modules.

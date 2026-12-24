@@ -1,0 +1,34 @@
+{
+  "challenge_module": "ChallengeH",
+  "solution_module": "SolutionH",
+  "theorem_names": [
+    "PathPeriods.WordPascal.verifyH_mixed",
+    "PathPeriods.MajorIndex.verifyH_formula",
+    "PathPeriods.MajorIndex.verifyH_degree",
+    "PathPeriods.MajorIndex.verifyH_proper",
+    "PathPeriods.MajorIndex.verifyH_value",
+    "PathPeriods.WordLabelling.verifyH_compatible",
+    "PathPeriods.WordLabelling.verifyH_exists_labels",
+    "PathPeriods.WordLabelling.verifyH_series",
+    "PathPeriods.WordLabelling.verifyH_numerator",
+    "PathPeriods.TiedWeight.verifyH_indicator",
+    "PathPeriods.TiedWeight.verifyH_count",
+    "PathPeriods.TiedWeight.verifyH_series",
+    "PathPeriods.TiedSlice.verifyH_lattice",
+    "PathPeriods.FixedShuffle.verifyH_pinned",
+    "PathPeriods.FixedShuffle.verifyH_fixed",
+    "PathPeriods.ShuffleSum.verifyH_expansion",
+    "PathPeriods.ShuffleSum.verifyH_series",
+    "PathPeriods.WordJoin.verifyH_series",
+    "PathPeriods.WordShuffle.verifyH_faces",
+    "PathPeriods.WordShuffle.verifyH_clears",
+    "PathPeriods.WordShuffle.verifyH_expansion",
+    "PathPeriods.WordShuffle.verifyH_terms",
+    "PathPeriods.WordShuffle.verifyH_bounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
