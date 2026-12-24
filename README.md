@@ -82,3 +82,9 @@ The comparison with the specialized cut expansion is in ChallengeG. See `compara
 We determine all connected ideals and their sizes. The relation between the crossing ideals gives a unique normal form and the product formula for the series.
 
 Both arm lengths may be zero. The product is checked against the label counts. See `comparator-J.json`, `ChallengeJ.lean` and `SolutionJ.lean`. Use `lake build ChallengeJ SolutionJ` to check these modules.
+
+## Two primality queries for the exceptional shape
+
+For all lengths of the two arms, integer bisection and the maximal exact power yield the period ratio using at most two primality queries. The supporting statements bound the bases, exponents and powers compared in each bisection.
+
+This proof was added after the preprint release. It treats the exceptional branch. It does not establish the complete bit complexity of the general algorithm. See `comparator-L.json`, `ChallengeL.lean` and `SolutionL.lean`. Use `lake build ChallengeL SolutionL` to check these modules.

@@ -1,0 +1,26 @@
+{
+  "challenge_module": "ChallengeL",
+  "solution_module": "SolutionL",
+  "theorem_names": [
+    "PathPeriods.BinaryPrefix.bracket",
+    "PathPeriods.BinaryPrefix.root_spec",
+    "PathPeriods.BinaryPrefix.root_of_power",
+    "PathPeriods.BinaryPrefix.eligible",
+    "PathPeriods.BinaryPrefix.maximal",
+    "PathPeriods.BinaryPrefix.recover",
+    "PathPeriods.BinaryPrefix.prime_test",
+    "PathPeriods.BinaryPrefix.candidates",
+    "PathPeriods.BinaryPrefix.missing_iff",
+    "PathPeriods.BinaryPrefix.hit_ratio",
+    "PathPeriods.BinaryPrefix.hit_of_lost",
+    "PathPeriods.BinaryPrefix.correct",
+    "PathPeriods.BinaryPrefix.query_bound",
+    "PathPeriods.BinaryPrefix.two_queries",
+    "PathPeriods.BinaryPrefix.power_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
