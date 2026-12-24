@@ -1,0 +1,22 @@
+{
+  "challenge_module": "ChallengeN",
+  "solution_module": "SolutionN",
+  "theorem_names": [
+    "PathPeriods.ScanCounts.drop_iff",
+    "PathPeriods.ScanCounts.check",
+    "PathPeriods.ScanCounts.division",
+    "PathPeriods.ScanCounts.sum_range",
+    "PathPeriods.ScanCounts.coordinates",
+    "PathPeriods.ScanCounts.paths",
+    "PathPeriods.ScanCounts.small",
+    "PathPeriods.ScanCounts.scan_total",
+    "PathPeriods.ScanCounts.fallback",
+    "PathPeriods.ScanCounts.two_examples",
+    "PathPeriods.ScanCounts.reductions"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

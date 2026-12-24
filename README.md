@@ -94,3 +94,9 @@ This proof was added after the preprint release. It treats the exceptional branc
 If every specified prime power has a certified pole at the indicated order, the least period equals the vertex denominator. The certificate may use a different field at each order.
 
 This post-release proof gives a sufficient criterion and explains the transfer from a primitive root in a field to the complex pole test. It does not include an exhaustive replay of the long-prefix scan. See `comparator-M.json`, `ChallengeM.lean` and `SolutionM.lean`. Use `lake build ChallengeM SolutionM` to check these modules.
+
+## Checks for the single reversal and finite index ranges
+
+We connect the one-reversal residue test to rational cyclotomic division and count the reductions on 1953 paths. The other targets check index totals, the two observed examples and the fallback at 27 vertices.
+
+These post-release results do not certify the Python implementation, the total of 35 three-run collapses or exhaustion of the long-prefix search. See `comparator-N.json`, `ChallengeN.lean` and `SolutionN.lean`. Use `lake build ChallengeN SolutionN` to check these modules.
