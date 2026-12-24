@@ -10,7 +10,8 @@
     "PathPeriods.WordDescentPoly.verifyK_depends",
     "PathPeriods.WordDescentPoly.verifyK_recurrence",
     "PathPeriods.WordDescentPoly.verifyK_pascal",
-    "PathPeriods.WordDescentPoly.verifyK_negative"
+    "PathPeriods.WordDescentPoly.verifyK_negative",
+    "PathPeriods.WordDescent.desc._proof_2"
   ],
   "permitted_axioms": [
     "propext",
