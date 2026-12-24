@@ -112,3 +112,9 @@ The argument includes singleton paths and applies to every orientation counted i
 For all three-run paths with positive run lengths and at most 22 vertices, exactly 35 have least quasiperiod smaller than the vertex denominator. The Lean kernel checks each case by integer nondivisibility or an explicit polynomial quotient.
 
 The five proof modules are concatenated in dependency order. Each quotient is checked using the factorial coefficient bound on the marked path numerator. The counted value is a sum of indicators of actual period loss. No external table is accepted as a premise. See `comparator-P.json`, `ChallengeP.lean` and `SolutionP.lean`. Use `lake build ChallengeP SolutionP` to check these modules.
+
+## Long single reversals, fallback cases and pole output
+
+For a single weak minus and a prefix of length at least twice the suffix length plus two, the exact loss condition is a = 5m+4 and m = 3^k-1 for k at least two. Independent integer certificates verify each of the 24 remaining fallback examples with no period loss. A separate family gives an exponential lower bound for listing pole orders.
+
+The mathematical results refer to Sections 6 through 8. The sample list is explicit and does not assert exhaustive coverage of the long search. The bit complexity of the full reduction remains outside the targets. The proof modules are LongReversal, PoleOutput and SieveFallback. See `comparator-Q.json`, `ChallengeQ.lean` and `SolutionQ.lean`. Use `lake build ChallengeQ SolutionQ` to check these modules.

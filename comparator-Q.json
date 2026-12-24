@@ -1,0 +1,30 @@
+{
+  "challenge_module": "ChallengeQ",
+  "solution_module": "SolutionQ",
+  "theorem_names": [
+    "PathPeriods.LongReversal.exact_multiple",
+    "PathPeriods.LongReversal.cutoff",
+    "PathPeriods.LongReversal.all_lengths",
+    "PathPeriods.LongReversal.ratio",
+    "PathPeriods.LongReversal.scan",
+    "PathPeriods.PoleOutput.cancel",
+    "PathPeriods.PoleOutput.expansion",
+    "PathPeriods.PoleOutput.all_orders",
+    "PathPeriods.PoleOutput.exponential",
+    "PathPeriods.SieveFallback.phi_two",
+    "PathPeriods.SieveFallback.actual",
+    "PathPeriods.SieveFallback.probe_dvd",
+    "PathPeriods.SieveFallback.primes",
+    "PathPeriods.SieveFallback.bound",
+    "PathPeriods.SieveFallback.cover_prefix",
+    "PathPeriods.SieveFallback.cuts_dvd",
+    "PathPeriods.SieveFallback.sound",
+    "PathPeriods.SieveFallback.kernel",
+    "PathPeriods.SieveFallback.fallback"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
