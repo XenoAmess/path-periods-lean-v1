@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ChallengeO",
+  "solution_module": "SolutionO",
+  "theorem_names": [
+    "PathPeriods.PathDivision.image",
+    "PathPeriods.PathDivision.stops",
+    "PathPeriods.PathDivision.unique",
+    "PathPeriods.PathDivision.multiplicity",
+    "PathPeriods.PathDivision.paths"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

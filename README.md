@@ -100,3 +100,9 @@ This post-release proof gives a sufficient criterion and explains the transfer f
 We connect the one-reversal residue test to rational cyclotomic division and count the reductions on 1953 paths. The other targets check index totals, the two observed examples and the fallback at 27 vertices.
 
 These post-release results do not certify the Python implementation, the total of 35 three-run collapses or exhaustion of the long-prefix search. See `comparator-N.json`, `ChallengeN.lean` and `SolutionN.lean`. Use `lake build ChallengeN SolutionN` to check these modules.
+
+## Cyclotomic division for all orientations
+
+For any marked path and each positive order, repeated cyclotomic division of the signed cut numerator has a unique stopping point. The resulting pole multiplicity agrees with the first surviving integer moment.
+
+The argument includes singleton paths and applies to every orientation counted in Section 8. The solution is the unmodified PathDivision module. Theorems quantify over the mathematical procedures and make no assertion about the implementation of a Python interpreter. See `comparator-O.json`, `ChallengeO.lean` and `SolutionO.lean`. Use `lake build ChallengeO SolutionO` to check these modules.
