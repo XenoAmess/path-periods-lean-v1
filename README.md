@@ -40,3 +40,9 @@ The 25 targets include a direct proof for the path polynomial in the qualitative
 For weak edges and one reversed edge we compute the multiplicity at each order, the least period and the missing orders, and prove sharp bounds for the two thresholds.
 
 The residue formula uses the size of the left chain. The period and threshold results require at least three vertices in the right chain. See `comparator-D.json`, `ChallengeD.lean` and `SolutionD.lean`. Use `lake build ChallengeD SolutionD` to check these modules.
+
+## Marked paths with one reversed edge
+
+The two arms carry arbitrary strictness patterns. We determine the central and noncentral cancellations, classify the lost prime powers and give the sharp bounds in terms of the marks.
+
+The targets include both central examples and the obstruction to a uniform subquadratic threshold. See `comparator-E.json`, `ChallengeE.lean` and `SolutionE.lean`. Use `lake build ChallengeE SolutionE` to check these modules.
