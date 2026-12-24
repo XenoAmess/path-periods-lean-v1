@@ -46,3 +46,9 @@ The residue formula uses the size of the left chain. The period and threshold re
 The two arms carry arbitrary strictness patterns. We determine the central and noncentral cancellations, classify the lost prime powers and give the sharp bounds in terms of the marks.
 
 The targets include both central examples and the obstruction to a uniform subquadratic threshold. See `comparator-E.json`, `ChallengeE.lean` and `SolutionE.lean`. Use `lake build ChallengeE SolutionE` to check these modules.
+
+## Gaussian multiplicities and two finite counts
+
+A Gaussian binomial minus a monomial has root multiplicity at most two at roots of unity. The targets include the cyclotomic division criterion and the two finite counts for marked suffixes and Gaussian multiplicities.
+
+These are statements about the mathematical counts in the preprint. They do not certify any particular Python implementation. See `comparator-I.json`, `ChallengeI.lean` and `SolutionI.lean`. Use `lake build ChallengeI SolutionI` to check these modules.

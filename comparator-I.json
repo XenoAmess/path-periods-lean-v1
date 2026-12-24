@@ -1,0 +1,21 @@
+{
+  "challenge_module": "ChallengeI",
+  "solution_module": "SolutionI",
+  "theorem_names": [
+    "PathPeriods.CentreOrder.verifyI_at_root",
+    "PathPeriods.CentreOrder.verifyI_gaussian",
+    "PathPeriods.CyclotomicDivision.verifyI_iff_mult",
+    "PathPeriods.GaussianCensus.verifyI_zero_test",
+    "PathPeriods.GaussianCensus.verifyI_exact_order",
+    "PathPeriods.GaussianCensus.verifyI_division",
+    "PathPeriods.Census.verifyI_roots",
+    "PathPeriods.Census.verifyI_division_counts",
+    "PathPeriods.Census.verifyI_termination",
+    "PathPeriods.Census.verifyI_marked"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
