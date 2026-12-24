@@ -22,3 +22,9 @@ The exact 29 targets appear in `comparator.json`. The statement file `Challenge.
 This snapshot covers selected conclusions and makes no claim to check every statement or computational experiment in the preprint. It is intended for mechanical preflight. No registration or external peer review is claimed.
 
 Use Lean 4.37.1 and the committed manifest. Run `lake exe cache get`, then `lake build Challenge Solution`. The workflow pins both the pipeline revision and the reusable workflow. The preprint and this project disclose the use of OpenAI Codex. The code is distributed under the MIT license.
+
+## Cancellation and marked counts
+
+The integer moment test recovers pole orders, and the corresponding divisibility condition detects period collapse. This group also treats strict edges, monomial substitutions and the analytic estimates at primitive roots.
+
+The numbered results include the short and large residue lemmas. The 54 targets are distinct from the proof entry points in the first comparison. Their implementation uses modules from the same archive. See `comparator-B.json`, `ChallengeB.lean` and `SolutionB.lean`. Use `lake build ChallengeB SolutionB` to check these modules.
