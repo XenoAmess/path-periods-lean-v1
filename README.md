@@ -64,3 +64,9 @@ The last group of proofs in the umbrella module PathPeriods.lean is reproduced i
 The major index enumerates the marked labels. Inclusion and exclusion at tied edges and a shuffle with fixed final entry give further descriptions of the series.
 
 The statements distinguish the strict conditions on the labels from the closed slice used for denominators. See `comparator-H.json`, `ChallengeH.lean` and `SolutionH.lean`. Use `lake build ChallengeH SolutionH` to check these modules.
+
+## Transfer, support and specialization
+
+We verify conditional weights, marked transfers, the Gaussian factors and coefficient support, and the interpretation of evaluation at one by linear extensions.
+
+Additional targets compare orders before and after a strict prefix and relate the expansion to the descent polynomial. See `comparator-G.json`, `ChallengeG.lean` and `SolutionG.lean`. Use `lake build ChallengeG SolutionG` to check these modules.
