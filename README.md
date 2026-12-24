@@ -76,3 +76,9 @@ Additional targets compare orders before and after a strict prefix and relate th
 The polynomial for the prescribed descent set satisfies a recurrence and gives identities at negative integral arguments.
 
 The comparison with the specialized cut expansion is in ChallengeG. See `comparator-K.json`, `ChallengeK.lean` and `SolutionK.lean`. Use `lake build ChallengeK SolutionK` to check these modules.
+
+## The ideal relation for the exceptional shape
+
+We determine all connected ideals and their sizes. The relation between the crossing ideals gives a unique normal form and the product formula for the series.
+
+Both arm lengths may be zero. The product is checked against the label counts. See `comparator-J.json`, `ChallengeJ.lean` and `SolutionJ.lean`. Use `lake build ChallengeJ SolutionJ` to check these modules.
