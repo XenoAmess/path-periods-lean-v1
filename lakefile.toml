@@ -141,3 +141,9 @@ name = "ChallengeV"
 
 [[lean_lib]]
 name = "SolutionV"
+
+[[lean_lib]]
+name = "ChallengeW"
+
+[[lean_lib]]
+name = "SolutionW"

@@ -154,3 +154,9 @@ See `comparator-U.json`, `ChallengeU.lean` and `SolutionU.lean`. Run `lake build
 This comparison covers all eligible suffixes at lengths 13 and 14 and all allowed prefixes. The calculation for length 14 uses a smaller set of imports. LightProof proves equality with the original computations on arbitrary input trees. The comparison target uses the original period and denominator. It classifies these two lengths only.
 
 See `comparator-V.json`, `ChallengeV.lean` and `SolutionV.lean`. Run `lake build ChallengeV SolutionV` to check these modules.
+
+## Classification at suffix lengths 17 through 20
+
+The number of runs counts the initial minus. The proof uses the same order tests and disjoint initial positions as for the upper boundary of the search. Every allowed prefix in the four consecutive lengths is covered.
+
+See `comparator-W.json`, `ChallengeW.lean` and `SolutionW.lean`. Run `lake build ChallengeW SolutionW` to check these modules.

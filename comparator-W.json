@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ChallengeW",
+  "solution_module": "SolutionW",
+  "theorem_names": [
+    "PathPeriods.SearchBatch.verifyW_band"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
