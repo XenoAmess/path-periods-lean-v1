@@ -221,3 +221,9 @@ name = "ChallengeAI"
 
 [[lean_lib]]
 name = "SolutionAI"
+
+[[lean_lib]]
+name = "ChallengeAJ"
+
+[[lean_lib]]
+name = "SolutionAJ"

@@ -1,0 +1,30 @@
+project:
+  name: "Ehrhart Period Collapse for Path Posets — Long search at suffix length 35"
+  description: >-
+    This comparison classifies all eligible inputs at suffix length 35 in the preprint search. The first minus is part of the suffix. The proof checks the minimum period against the denominator using exact integer certificates.
+  authors: ["Jin Xu"]
+  responsible_maintainers: ["Jin Xu"]
+  license: MIT
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05A15", "52B20"]
+sources:
+  - title: "Ehrhart Period Collapse for Path Posets"
+    type: paper
+    authors: ["Jin Xu"]
+    id: "https://doi.org/10.5281/zenodo.25610594"
+    relationship: formalizes
+    notes: "Preprint 1.0. See comparator-AJ.json for the targets. See README.md for the scope."
+automation:
+  methods:
+    - method: agent
+      tool_setup: "OpenAI Codex in a local Lean 4 environment"
+  notes: >-
+    Jin Xu proposed the topic and conjectures, contributed to parts of
+    the derivations and assessed methods. Codex developed mathematical
+    arguments, wrote the proofs and produced the Lean files and checks.
+review:
+  status: agent-reviewed
+  notes: >-
+    Automated review, local Lean replay, axiom checks and statement
+    comparison. No external human peer review is claimed.

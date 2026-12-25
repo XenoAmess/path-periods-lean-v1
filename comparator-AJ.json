@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ChallengeAJ",
+  "solution_module": "SolutionAJ",
+  "theorem_names": [
+    "PathPeriods.SearchBatch.verifyAJ_band"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
