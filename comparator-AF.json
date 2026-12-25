@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ChallengeAF",
+  "solution_module": "SolutionAF",
+  "theorem_names": [
+    "PathPeriods.SearchBatch.verifyAF_band"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
