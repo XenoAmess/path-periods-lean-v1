@@ -160,3 +160,9 @@ See `comparator-V.json`, `ChallengeV.lean` and `SolutionV.lean`. Run `lake build
 The number of runs counts the initial minus. The proof uses the same order tests and disjoint initial positions as for the upper boundary of the search. Every allowed prefix in the four consecutive lengths is covered.
 
 See `comparator-W.json`, `ChallengeW.lean` and `SolutionW.lean`. Run `lake build ChallengeW SolutionW` to check these modules.
+
+## Long search at suffix length 15
+
+This comparison classifies all eligible inputs at suffix length 15 in the preprint search. The first minus is part of the suffix. The proof checks the minimum period against the denominator using exact integer certificates. Input endpoints are inclusive. Each comparison covers the stated range only.
+
+See `comparator-X.json`, `ChallengeX.lean` and `SolutionX.lean`. Run `lake build ChallengeX SolutionX` to check these modules.
