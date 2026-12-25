@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ChallengeAL",
+  "solution_module": "SolutionAL",
+  "theorem_names": [
+    "PathPeriods.SearchBatch.verifyAL_partition",
+    "PathPeriods.SearchBatch.verifyAL_losses",
+    "PathPeriods.SearchBatch.verifyAL_line"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

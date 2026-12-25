@@ -2,6 +2,12 @@
 
 [Preprint 1.0 by Jin Xu](https://doi.org/10.5281/zenodo.25610594) · [Read the paper](https://zenodo.org/records/25610594/preview/main.pdf)
 
+## Proofs for version 1.0
+
+The [Zenodo record](https://doi.org/10.5281/zenodo.25610594) preserves the paper and the files available at publication. This repository also contains later proofs for the same statements. Each comparison has a separate theorem list and a matching challenge and solution. Earlier descriptions of partial ranges refer to the corresponding comparisons.
+
+For the search in Section 8, [VerifiedSearch.lean](VerifiedSearch.lean) combines eighteen unconditional results on disjoint ranges. The two losses have suffix lengths 8 and 26 and prefix lengths 44 and 134, respectively. The proof covers the finite domain specified in the paper. A uniform linear bound for unrestricted suffix lengths remains open.
+
 ## Fixed suffix classification
 
 A sign describes an edge of a path. A plus requires the label on the left to be at least the one on the right. A minus reverses that inequality. A true mark makes the inequality strict. Prepend a weak plus chain of length `a` to a fixed suffix of length `m` beginning with a minus. The question is when infinitely many values of `a` give a least quasiperiod `T` smaller than the vertex denominator `D`.
@@ -244,3 +250,9 @@ See `comparator-AJ.json`, `ChallengeAJ.lean` and `SolutionAJ.lean`. Run `lake bu
 This comparison classifies all eligible inputs at suffix length 36 in the preprint search. The first minus is part of the suffix. The proof checks the minimum period against the denominator using exact integer certificates. Input endpoints are inclusive. Each comparison covers the stated range only.
 
 See `comparator-AK.json`, `ChallengeAK.lean` and `SolutionAK.lean`. Run `lake build ChallengeAK SolutionAK` to check these modules.
+
+## Exhaustion of the long-prefix search
+
+The classification on the whole eligible domain is equivalent to the conjunction of the eighteen range statements. It is also equivalent to an equality of sets giving precisely the two losses. Both satisfy the linear identity in the preprint. Each range is an unconditional theorem with its own independent comparison. The two equivalences and the arithmetic identity are the three targets of AL. The file `VerifiedSearch.lean` applies the equivalences to all eighteen solutions to obtain the closed results `all_pairs`, `exactly_two` and `on_line` in the namespace `PathPeriods.SearchBatch`. Build them with `lake build VerifiedSearch` under Lean 4.37.1. The build replays the integer reductions and can take several hours. See comparison S for the equivalence of membership and eligibility and the domain cardinality of 14,184,328.
+
+See `comparator-AL.json`, `ChallengeAL.lean` and `SolutionAL.lean`. Run `lake build ChallengeAL SolutionAL` to check these modules.

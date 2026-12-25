@@ -233,3 +233,12 @@ name = "ChallengeAK"
 
 [[lean_lib]]
 name = "SolutionAK"
+
+[[lean_lib]]
+name = "ChallengeAL"
+
+[[lean_lib]]
+name = "SolutionAL"
+
+[[lean_lib]]
+name = "VerifiedSearch"
