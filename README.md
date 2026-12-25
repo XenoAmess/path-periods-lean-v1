@@ -166,3 +166,9 @@ See `comparator-W.json`, `ChallengeW.lean` and `SolutionW.lean`. Run `lake build
 This comparison classifies all eligible inputs at suffix length 15 in the preprint search. The first minus is part of the suffix. The proof checks the minimum period against the denominator using exact integer certificates. Input endpoints are inclusive. Each comparison covers the stated range only.
 
 See `comparator-X.json`, `ChallengeX.lean` and `SolutionX.lean`. Run `lake build ChallengeX SolutionX` to check these modules.
+
+## Long search at suffix lengths 21 through 24
+
+This comparison classifies all eligible inputs at suffix lengths 21 through 24 in the preprint search. The first minus is part of the suffix. The proof checks the minimum period against the denominator using exact integer certificates. Input endpoints are inclusive. Each comparison covers the stated range only.
+
+See `comparator-Y.json`, `ChallengeY.lean` and `SolutionY.lean`. Run `lake build ChallengeY SolutionY` to check these modules.
