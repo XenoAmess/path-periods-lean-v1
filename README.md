@@ -220,3 +220,9 @@ See `comparator-AF.json`, `ChallengeAF.lean` and `SolutionAF.lean`. Run `lake bu
 This comparison classifies all eligible inputs at suffix length 32 in the preprint search. The first minus is part of the suffix. The proof checks the minimum period against the denominator using exact integer certificates. Input endpoints are inclusive. Each comparison covers the stated range only.
 
 See `comparator-AG.json`, `ChallengeAG.lean` and `SolutionAG.lean`. Run `lake build ChallengeAG SolutionAG` to check these modules.
+
+## Long search at suffix length 33
+
+This comparison classifies all eligible inputs at suffix length 33 in the preprint search. The first minus is part of the suffix. The proof checks the minimum period against the denominator using exact integer certificates. Input endpoints are inclusive. Each comparison covers the stated range only.
+
+See `comparator-AH.json`, `ChallengeAH.lean` and `SolutionAH.lean`. Run `lake build ChallengeAH SolutionAH` to check these modules.
