@@ -4,6 +4,8 @@
 
 ## Proofs for version 1.0
 
+[Find all 41 results, declarations and full preflight runs in paper order](PROOFS.md)
+
 The [Zenodo record](https://doi.org/10.5281/zenodo.25610594) preserves the paper and the files available at publication. This repository also contains later proofs for the same statements. Each comparison has a separate theorem list and a matching challenge and solution. Earlier descriptions of partial ranges refer to the corresponding comparisons.
 
 For the search in Section 8, [VerifiedSearch.lean](VerifiedSearch.lean) combines eighteen unconditional results on disjoint ranges. The two losses have suffix lengths 8 and 26 and prefix lengths 44 and 134, respectively. The proof covers the finite domain specified in the paper. A uniform linear bound for unrestricted suffix lengths remains open.
