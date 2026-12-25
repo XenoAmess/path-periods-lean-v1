@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ChallengeV",
+  "solution_module": "SolutionV",
+  "theorem_names": [
+    "PathPeriods.SearchBatch.verifyV_band"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

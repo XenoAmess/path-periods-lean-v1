@@ -148,3 +148,9 @@ See `comparator-T.json`, `ChallengeT.lean` and `SolutionT.lean`. Run `lake build
 Two comparisons use the period and denominator from the preprint. The first treats all prefix lengths in the search at suffix lengths 6 through 12. The second treats every eligible suffix at the largest allowed prefix length, 504, and suffix length 36. The latter input set contains the all-minus suffix. To bound memory, the calculation partitions the remaining suffixes according to the position of their first plus. The two targets give partial coverage of the finite search.
 
 See `comparator-U.json`, `ChallengeU.lean` and `SolutionU.lean`. Run `lake build ChallengeU SolutionU` to check these modules.
+
+## Classification at suffix lengths 13 and 14
+
+This comparison covers all eligible suffixes at lengths 13 and 14 and all allowed prefixes. The calculation for length 14 uses a smaller set of imports. LightProof proves equality with the original computations on arbitrary input trees. The comparison target uses the original period and denominator. It classifies these two lengths only.
+
+See `comparator-V.json`, `ChallengeV.lean` and `SolutionV.lean`. Run `lake build ChallengeV SolutionV` to check these modules.
