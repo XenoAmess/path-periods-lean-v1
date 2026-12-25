@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ChallengeR",
+  "solution_module": "SolutionR",
+  "theorem_names": [
+    "PathPeriods.BitModel.verifyR_reduction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
