@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ChallengeT",
+  "solution_module": "SolutionT",
+  "theorem_names": [
+    "PathPeriods.BatchSmall.verifyT_short",
+    "PathPeriods.BatchSmall.verifyT_block"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -134,3 +134,11 @@ The input is a pair of the prefix length and a list of signs following the first
 There are 14,184,328 pairs. All 7,922 single-minus cases have been classified. Eleven of the 24 equal-period fallback examples already belong to this family, leaving 13 additional pairs. Both reported losses occur in the verified subset. The partition theorem identifies the exact remaining proposition, equality of the periods and denominators on 14,176,393 pairs. This proposition is still open in Lean. The number of cases in the verified subset is 7,935.
 
 See `comparator-S.json`, `ChallengeS.lean` and `SolutionS.lean`. Run `lake build ChallengeS SolutionS` to check these modules.
+
+## Long search for short suffixes and a block at length 16
+
+The length counts the initial minus. This installment proves the full classification for suffix lengths 3 to 5 and one block of 2,048 inputs at suffix length 16, prefix length 221. The fixed last four signs are minus, plus, minus, plus. The Boolean lists in the two statements omit the initial minus. In these ranges the loss list is empty.
+
+The proof tests the polynomial numerator at integers. Several evaluations are stored in disjoint fields of one natural number. A bound on carries and a proof that the tests cover the maximal prime powers justify the calculation. Lean checks each test by kernel reduction. The claims here do not cover the entire long search.
+
+See `comparator-T.json`, `ChallengeT.lean` and `SolutionT.lean`. Run `lake build ChallengeT SolutionT` to check these modules.
