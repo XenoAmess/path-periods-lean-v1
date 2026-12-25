@@ -126,3 +126,11 @@ The preprint bounds the number of primality tests by two. This proof of the coro
 The input consists of the binary prefix length and a list of suffix signs with its first minus understood. ChallengeR defines the allowed operations and the cost certificate. Its cost parameter bounds work in a serial model with binary integer arithmetic, indexed arrays, bounded reductions and tables that read only the preceding layer. Constants, input registers, signs, iteration counts and lookup widths are explicit. The model charges a sixth-power allowance for elementary arithmetic, including schoolbook multiplication, division, Euclidean gcd in lcm, and trial division for the Möbius function on arguments bounded in value. Powers require a bound on the exponent itself. It does not include a primality algorithm or a simulation of a particular processor.
 
 The comparison target is `PathPeriods.BitModel.verifyR_reduction`. Its statement quantifies over every correct primality test. The two functions and a polynomial budget are chosen before the test and the input. See `comparator-R.json`, `ChallengeR.lean` and `SolutionR.lean`. Run `lake build ChallengeR SolutionR` to check these modules.
+
+## Exact domain of the long search
+
+The input is a pair of the prefix length and a list of signs following the first minus. A set of change positions encodes the list without duplicates. The number of runs includes the initial minus. The proof counts precisely the nonexceptional inputs with suffix length from 3 to 16, or from 17 to 36 with at most three runs. Both endpoints of the prefix interval are included.
+
+There are 14,184,328 pairs. All 7,922 single-minus cases have been classified. Eleven of the 24 equal-period fallback examples already belong to this family, leaving 13 additional pairs. Both reported losses occur in the verified subset. The partition theorem identifies the exact remaining proposition, equality of the periods and denominators on 14,176,393 pairs. This proposition is still open in Lean. The number of cases in the verified subset is 7,935.
+
+See `comparator-S.json`, `ChallengeS.lean` and `SolutionS.lean`. Run `lake build ChallengeS SolutionS` to check these modules.

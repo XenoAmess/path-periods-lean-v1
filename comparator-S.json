@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ChallengeS",
+  "solution_module": "SolutionS",
+  "theorem_names": [
+    "PathPeriods.SearchRegion.verifyS_partition",
+    "PathPeriods.SearchRegion.verifyS_overlap",
+    "PathPeriods.SearchRegion.verifyS_known"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
