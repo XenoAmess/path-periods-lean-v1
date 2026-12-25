@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ChallengeZ",
+  "solution_module": "SolutionZ",
+  "theorem_names": [
+    "PathPeriods.SearchBatch.verifyZ_band"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
