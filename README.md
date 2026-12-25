@@ -142,3 +142,9 @@ The length counts the initial minus. This installment proves the full classifica
 The proof tests the polynomial numerator at integers. Several evaluations are stored in disjoint fields of one natural number. A bound on carries and a proof that the tests cover the maximal prime powers justify the calculation. Lean checks each test by kernel reduction. The claims here do not cover the entire long search.
 
 See `comparator-T.json`, `ChallengeT.lean` and `SolutionT.lean`. Run `lake build ChallengeT SolutionT` to check these modules.
+
+## Long-search classification at lengths 6 through 12 and the upper corner
+
+Two comparisons use the period and denominator from the preprint. The first treats all prefix lengths in the search at suffix lengths 6 through 12. The second treats every eligible suffix at the largest allowed prefix length, 504, and suffix length 36. The latter input set contains the all-minus suffix. To bound memory, the calculation partitions the remaining suffixes according to the position of their first plus. The two targets give partial coverage of the finite search.
+
+See `comparator-U.json`, `ChallengeU.lean` and `SolutionU.lean`. Run `lake build ChallengeU SolutionU` to check these modules.

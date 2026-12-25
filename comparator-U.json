@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ChallengeU",
+  "solution_module": "SolutionU",
+  "theorem_names": [
+    "PathPeriods.BatchMid.verifyU_band",
+    "PathPeriods.BatchMid.verifyU_edge"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
