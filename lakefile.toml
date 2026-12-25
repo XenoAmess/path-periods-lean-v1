@@ -203,3 +203,9 @@ name = "ChallengeAF"
 
 [[lean_lib]]
 name = "SolutionAF"
+
+[[lean_lib]]
+name = "ChallengeAG"
+
+[[lean_lib]]
+name = "SolutionAG"
