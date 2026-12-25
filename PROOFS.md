@@ -23,12 +23,12 @@ For the finite search, [VerifiedSearch.lean](VerifiedSearch.lean) applies the pa
 | 138 | [Dimension, vertex count and the one-extra-vertex criterion](#b03) |
 | 153 | [Product enumeration and ideal support in the exceptional case](#c01) |
 | 153 | [Ideal sizes with multiplicity and a presentation by relations](#c05) |
-| 159 | [The unique missing order and the exact ratio](#c02) |
+| 159 | [Missing orders and the exact ratio](#c02) |
 | 177 | [The sharp threshold and the preceding length](#c03) |
 | 182 | [The shortest suffix and the eight-vertex example](#c04) |
 | 201 | [Marked transfer, support and the Gaussian factor](#d01) |
 | 230 | [Separating the suffix, specialization at one and degrees](#d02) |
-| 251 | [Two substitution roots and their simplicity](#d03) |
+| 251 | [Two marked families with the same simple substitution root](#d03) |
 | 275 | [Descent polynomials at negative integers](#d04) |
 | 309 | [Inclusion-exclusion, major index and shuffles with a prescribed last entry](#e01) |
 | 312 | [First-edge recurrence and positive Gaussian expansion](#e21) |
@@ -170,7 +170,7 @@ Ideal sizes with multiplicity and a presentation by relations
 
 ## C02
 
-The unique missing order and the exact ratio
+Missing orders and the exact ratio
 
 [SolutionF.lean](https://github.com/XenoAmess/path-periods-lean-v1/blob/fe9cd63527f44169d6e9a95d18bc76707d60ee0f/SolutionF.lean) · [Challenge](https://github.com/XenoAmess/path-periods-lean-v1/blob/fe9cd63527f44169d6e9a95d18bc76707d60ee0f/ChallengeF.lean) · [Full preflight](https://github.com/XenoAmess/path-periods-lean-v1/actions/runs/51656161203)
 
@@ -222,7 +222,7 @@ Separating the suffix, specialization at one and degrees
 
 ## D03
 
-Two substitution roots and their simplicity
+Two marked families with the same simple substitution root
 
 [SolutionB.lean](https://github.com/XenoAmess/path-periods-lean-v1/blob/d9d94250b3bb01003daa885f323faa567a24ebb7/SolutionB.lean) · [Challenge](https://github.com/XenoAmess/path-periods-lean-v1/blob/d9d94250b3bb01003daa885f323faa567a24ebb7/ChallengeB.lean) · [Full preflight](https://github.com/XenoAmess/path-periods-lean-v1/actions/runs/51652404004)
 
